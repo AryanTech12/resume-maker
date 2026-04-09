@@ -1,0 +1,57 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Left panel for the form inputs */
+.left-panel {
+  width: 50%;
+  padding: 2rem;
+  background-color: var(--surface);
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+  height: 100vh;
+}
+
+/* Right panel for the live preview */
+.right-panel {
+  width: 50%;
+  padding: 2rem;
+  background-color: var(--bg-color);
+  overflow-y: auto;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Add a nice title styling to the app header */
+.app-header {
+  margin-bottom: 2rem;
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.app-subtitle {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* Media query for smaller screens: Stack panels vertically instead of side-by-side */
+@media (max-width: 1024px) {
+  .app-container {
+    flex-direction: column;
+  }
+  
+  .left-panel, .right-panel {
+    width: 100%;
+    height: auto;
+    min-height: 50vh;
+  }
+}
